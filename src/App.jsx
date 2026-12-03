@@ -11,10 +11,7 @@ export default function App() {
   const [error, setError] = useState('');
 
   useEffect(() => {
-    setLoading(true);
-    setError('');
-    setWeather(null);
-
+    
     const subscription = getWeather(city).subscribe({
       next: (data) => {
         setWeather(data);
@@ -36,9 +33,14 @@ export default function App() {
 
     const trimmedCity = inputCity.trim();
 
-    if (trimmedCity) {
-      setCity(trimmedCity);
+    if (!trimmedCity || trimmedCity === city) {
+      return;
     }
+
+    setLoading(true);
+    setError('');
+    setWeather(null);
+    setCity(trimmedCity);
   }
 
   return (
