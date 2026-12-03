@@ -43,7 +43,10 @@ export default function App() {
 
   return (
     <main>
-      <h1>Weather App</h1>
+      <header className="app-header">
+        <h1>Weather App</h1>
+        <p>Current weather, anywhere</p>
+      </header>
 
       <form onSubmit={handleSearch}>
         <label htmlFor="city">City name</label>
@@ -63,6 +66,10 @@ export default function App() {
       {loading && <p>Loading weather...</p>}
       {error && <p role="alert">{error}</p>}
       {weather && <WeatherCard weather={weather} />}
+
+      <footer className="app-footer">
+        Weather data by OpenWeatherMap
+      </footer>
     </main>
   );
 }
