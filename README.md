@@ -125,13 +125,13 @@ Current weather information for Toronto.
 
 Weather information after searching for Belo Horizonte.
 
-![Current weather in Belo Horizonte](screenshots/weather-belo-horizonte.png)
+![Current weather in Belo Horizonte](screenshots/weather-belohorizonte.png)
 
 ### Error Handling
 
 An error message is displayed when the API cannot find the requested city.
 
-![Error message for an invalid city](screenshots/weather-error.png)
+![Error message for an invalid city](screenshots/weather-invalid.png)
 
 ## Notes and Assumptions
 
